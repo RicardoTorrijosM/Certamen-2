@@ -1,0 +1,44 @@
+[
+    {
+        "id": "6b15e246f198a",
+        "nombre": "Carlos Silva",
+        "apellido": "",
+        "rut": "18.111.222-3",
+        "correo": "carlos@upla.cl",
+        "numero_rifa": 15,
+        "numeros_rifa": [
+            15
+        ],
+        "cantidad_numeros": 1,
+        "total_pagar": 2000,
+        "ganador": false
+    },
+    {
+        "id": "6b15e4490b503",
+        "nombre": "Ricardo",
+        "apellido": "as",
+        "rut": "12333@asd",
+        "correo": "torrijosr2@gmail.com",
+        "numero_rifa": 7,
+        "numeros_rifa": [
+            7
+        ],
+        "cantidad_numeros": 1,
+        "total_pagar": 2000,
+        "ganador": false
+    },
+    {
+        "id": "6b161a62ca1f1",
+        "nombre": "Ricardo",
+        "apellido": "asd",
+        "rut": "12333@asd",
+        "correo": "torrijosr2@gmail.com",
+        "numero_rifa": 123,
+        "numeros_rifa": [
+            123
+        ],
+        "cantidad_numeros": 1,
+        "total_pagar": 2000,
+        "ganador": false
+    }
+]
